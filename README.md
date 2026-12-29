@@ -2,7 +2,7 @@
 
 **Esports Manager 2026 · Windows · 1.1.4.8**
 
-[Download UI RELOADED 1.0.0 (ZIP)](https://github.com/XLG-WSM/UI-RELOADED-Releases/releases/download/v1.0.0/UI-Reloaded-1.0.0.zip) · [Nexus Mods](https://www.nexusmods.com/esportsmanager2026/mods/155) · [Jersey Lab](https://github.com/XLG-WSM/JerseyLab/releases/latest)
+[Download UI RELOADED 1.0.1 (ZIP)](https://github.com/XLG-WSM/UI-RELOADED-Releases/releases/download/v1.0.1/UI-Reloaded-1.0.1.zip) · [Nexus Mods](https://www.nexusmods.com/esportsmanager2026/mods/155) · [Jersey Lab](https://github.com/XLG-WSM/JerseyLab/releases/latest)
 
 This is the public release. No activation key is required. Download the named ZIP above. GitHub’s automatically generated source archives contain only this guide.
 
@@ -16,7 +16,7 @@ Jersey Lab is optional. [Get it separately on GitHub](https://github.com/XLG-WSM
 
 ## Установка
 
-[Скачать UI RELOADED 1.0.0 (ZIP)](https://github.com/XLG-WSM/UI-RELOADED-Releases/releases/download/v1.0.0/UI-Reloaded-1.0.0.zip). Публичная версия работает без ключа. В автоматических архивах GitHub «Source code» лежит только эта инструкция.
+[Скачать UI RELOADED 1.0.1 (ZIP)](https://github.com/XLG-WSM/UI-RELOADED-Releases/releases/download/v1.0.1/UI-Reloaded-1.0.1.zip). Публичная версия работает без ключа. В автоматических архивах GitHub «Source code» лежит только эта инструкция.
 
 1. Закрой игру и сохрани резервные копии карьер, своих баз и настроек. При обновлении перенеси старые папки `EM26.Clubhouse` и `EM26.History` за пределы `BepInEx/plugins`.
 2. Установи [BepInEx 6 IL2CPP](https://github.com/XLG-WSM/BepInEx/releases/latest), [EM26 Face Megapack](https://steamcommunity.com/sharedfiles/filedetails/?id=3790789526) и [EM26 Logo Megapack](https://steamcommunity.com/sharedfiles/filedetails/?id=3790790555).
@@ -25,4 +25,4 @@ Jersey Lab is optional. [Get it separately on GitHub](https://github.com/XLG-WSM
 [Jersey Lab](https://github.com/XLG-WSM/JerseyLab/releases/latest) устанавливается отдельно по желанию.
 
 **SHA-256**  
-`df7fd3db2b377aa787a9a4b7b726bc20da714159310337ed85da66fcb0b6b111`
+`6ec710eadec50e737348ddd86518ea901ee652d41bfbfc634dd6fd3e9d96dc88`
